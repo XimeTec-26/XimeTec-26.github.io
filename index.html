@@ -1,0 +1,2032 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light ">
+
+<head>
+    <title>Arquitectura de Computadoras</title>
+    <link rel="shortcut icon" href="img/favicon.png">
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" type="text/css" href="css/normalize.css">
+</head>
+
+
+
+<body style="background-image: url('img/fondo2.jpeg');" class="container mt-3">
+    <header>
+        
+        <nav class="navbar" style="background-color: #ffffff; width: 1225px;" data-bs-theme="light">
+
+            <a>
+                <h1 style="text-align: center;"><i>Arquitectura de Computadoras</i></h1>
+            </a>
+
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#trabajos">trabajos</a>
+                <a href="#bibliografías">Bibliografías</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contactenos">Contáctenos</a>
+
+        </nav>
+        
+    </header>
+
+
+
+    <section id="inicio"></section>
+    <div class="container mt-3">
+        <div class="row">
+            <div class="card me-4" style=" width: 18rem;">
+                <img src="img/portada.jpg" class="card-img-top mt-2" alt="..." style="height: 200px; width: 260px;">
+                <div class="card-body">
+                    <h5 class="card-title" style="text-align: center;">Unidad 1</h5>
+                    <p class="card-text" style="text-align: center;">Arquitectura de Computadoras.</p>
+
+                    <br><br>
+
+                    <!-- Button trigger modal -->
+                    <div class="text-center">
+                        <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+                            Ver
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card me-4" style="width: 18rem;">
+                <img src="img/procesador.jpg" class="card-img-top mt-2" alt="..." style="height: 200px; width: 260px;">
+                <div class="card-body">
+                    <h5 class="card-title" style="text-align: center;">Unidad 2</h5>
+                    <p class="card-text" style="text-align: center;">Estructura y Funcionamiento del procesador.</p>
+                    <!--<a href="#" class="btn btn-primary">Go somewhere</a>-->
+
+                    <!-- Button trigger modal -->
+                    <div class="text-center">
+                        <button type="button" class="btn btn-info mt-4" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal2">
+                            Ver
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card me-4" style="width: 18rem;">
+                <img src="img/ensambleEC.jpg" class="card-img-top mt-2" alt="..." style="height: 200px; width: 260px;">
+                <div class="card-body">
+                    <h5 class="card-title" style="text-align: center;">Unidad 3</h5>
+                    <p class="card-text" style="text-align: center;">Selección de componentes para ensamble de equipo de
+                        computo.</p>
+                    <!--<a href="#" class="btn btn-primary">Go somewhere</a>-->
+
+                    <!-- Button trigger modal -->
+                    <div class="text-center">
+                        <button type="button" class="btn btn-info" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal3">
+                            Ver
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card me-4" style="width: 18rem;">
+                <img src="img/Procesamiento_Paralelo.jpg" class="card-img-top mt-2" alt="..."
+                    style="height: 200px; width: 260px;">
+                <div class="card-body">
+                    <h5 class="card-title" style="text-align: center;">Unidad 4</h5>
+                    <p class="card-text" style="text-align: center;">Procesamiento Paralelo.</p>
+                    <!--<a href="#" class="btn btn-primary">Go somewhere</a>-->
+
+                    <br><br>
+
+                    <!-- Button trigger modal -->
+                    <div class="text-center">
+                        <button type="button" class="btn btn-info" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal4">
+                            Ver
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+        </section>
+
+
+    </div>
+
+    <main>
+
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModal1Label">Unidad 1</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <b><i>1.1 Modelos de arquitectura de cómputo</i></b>
+                    </div>
+                    <div class="modal-body"><i>
+                            <p class="text-decoration-underline" style="text-align: justify;">CLÁSICAS:</p>
+                            El modelo de arquitectura de cómputo clásica predominante
+                            es la arquitectura Von Neumann. Se caracteriza por utilizar
+                            una única unidad de procesamiento (CPU) y una memoria compartida
+                            para almacenar tanto datos como instrucciones, conectadas por un
+                            sistema de buses. Este diseño secuencial es la base de la mayoría
+                            de computadoras modernas y la ENIAC.
+                            <img src="img/VonNeumann.jpg" class="card-img-top mt-2" alt="..."
+                                style="height: 160px; width: 360px; align-items: center;">
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline">SEGMENTADAS:</p>
+                        El modelo de arquitectura de cómputo segmentada (pipelining)
+                        mejora el rendimiento del procesador al dividir el ciclo de
+                        instrucción en etapas independientes (búsqueda, decodificación,
+                        ejecución, acceso a memoria, escritura) que operan en paralelo.
+                        Permite procesar múltiples instrucciones simultáneamente, aumentando
+                        el rendimiento sin reducir el tiempo de cada instrucción.
+
+                        <img src="img/Segmentadas.png" class="card-img-top mt-2" alt="..."
+                            style="height: 190px; width: 390px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline">MULTIPROCESAMIENTO:</p>
+                        El modelo de arquitectura de multiprocesamiento utiliza dos o más
+                        procesadores (CPUs) independientes en un mismo sistema para ejecutar
+                        tareas simultáneamente, aumentando el rendimiento y paralelismo. Se
+                        clasifican principalmente en sistemas de memoria compartida (SMP, UMA,
+                        NUMA) o distribuida, siendo los de memoria compartida los más comunes
+                        para alto desempeño.
+                        <img src="img/Multiprocesador.png" class="card-img-top mt-2" alt="..."
+                            style="height: 170px; width: 360px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>1.2 Análisis de los componentes</i></b>
+                    </div>
+                    <div class="modal-body">
+                        Los componentes de una computadora son los elementos físicos
+                        (hardware) esenciales que, al trabajar en conjunto, permiten su
+                        funcionamiento que pueden estar tanto dentro de la computadora y ser
+                        parte de ella (internos), como fuera de la computadora y ser externos a ella
+                        (externos)
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i> 1.2.1 Arquitecturas</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline">
+                            Arquitectura RISC (Reduced Instruction Set Computer)</p>
+
+                        Es un enfoque de diseño de procesadores y computadoras que
+                        se caracteriza por utilizar un conjunto de instrucciones reducido y
+                        altamente optimizado. Los procesadores RISC ejecutan instrucciones
+                        en un solo ciclo de reloj, lo que los hace más eficientes en operaciones
+                        simples y repetitivas. Además, pueden alcanzar altos niveles de rendimiento,
+                        siendo particularmente útiles en aplicaciones que requieren un procesamiento
+                        intensivo, como servidores y teléfonos.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline">
+                            Arquitectura CISC (Complex Instruction Set Computer)</p>
+
+                        A diferencia de RISC, los procesadores CISC utilizan un conjunto de
+                        instrucciones más amplio y diverso. Tales instrucciones pueden
+                        realizar tareas más complejas en un solo ciclo de reloj, lo que facilita
+                        la programación, pero puede afectar el rendimiento en ciertos escenarios.
+                        <img src="img/RISCYCISC.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 170px; width: 360px;">
+                    </div>
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    1.2.2 Unidad central de procesamiento(CPU)</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        La CPU es el administrador dentro de la computadora donde la
+                        entrada de datos se transforma en salida de información. Almacena
+                        y ejecuta instrucciones de programa a través de sus vastas redes de
+                        circuitos. puede realizar múltiples tareas. Esto significa que también
+                        es la parte de la computadora que regula simultáneamente las funciones
+                        internas de la computadora.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Unidad Aritmetica Lógica(ALU)</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i> Una ALU es una de las piezas clave dentro de la unidad central de
+                            procesamiento (CPU) de una computadora. Se encarga de realizar operaciones
+                            aritméticas, como suma y resta, y operaciones lógicas como AND, OR o comparaciones
+                            de valores.
+                        </i>
+                    </div>
+
+                    <div class="modal-body"> Contiene:</div>
+
+                    <div class="modal-body">
+                        • Circuitos aritméticos que ejecutan operaciones matemáticas básicas.</div>
+                    <div class="modal-body"> • Circuitos lógicos (como puertas AND, OR,XOR) responsables de procesar
+                        operaciones a nivel lógico.</div>
+
+                    <div class="modal-body"> • Circuitos de control que dirigen el flujo de instrucciones y datos dentro
+                        de la ALU.</i>
+                        <img src="img/ALU.png" class="card-img-top mt-2" alt="..." style="height: 170px; width: 360px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Unidad de Control(UC)</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i> La unidad de control es un componente esencial dentro de la unidad central de
+                            procesamiento (CPU) u función principa es coordinar y gestionar la ejecución de
+                            instrucciones. Interpreta y decodifica las instrucciones que se obtienen de la
+                            memoria, regula el flujo de datos entre diferentes partes de la CPU y asegura el
+                            correcto funcionamiento de todo elprocesador.
+                        </i>
+                        <img src="img/UNCON.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 210px; width: 360px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Registros</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i> Los registros de CPU son pequeñas ubicaciones de memoria de alta velocidad dentro del
+                            procesador, utilizadas para almacenar datos temporales, instrucciones y estados de control
+                            durante la ejecución de tareas. Actúan como el área de almacenamiento más rápida de la
+                            computadora,
+                            permitiendo un acceso inmediato y crucial para las operaciones matemáticas y de direcciones.
+                        </i>
+                        <img src="img/Registros.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 220px; width: 360px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Buses</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i> Los buses de la CPU son sistemas digitales de cables o pistas de circuito impreso que
+                            transfieren
+                            datos entre el procesador, la memoria y los periféricos de entrada/salida. Centralizan la
+                            comunicación
+                            para mejorar la eficiencia y se dividen en tres tipos principales: de datos, direcciones y
+                            control,
+                            formando en conjunto el bus del sistema o front-side bus.
+
+                            <p class="text-decoration-underline">Bus del Sistema (System Bus):</p>
+                            Conecta la CPU con la memoria principal y componentes principales.
+
+                            <p class="text-decoration-underline">Bus Local:</p>
+                            Conecta dispositivos de alta velocidad directamente a la CPU, evitando cuellos de
+                            botella del bus de expansión.
+                        </i>
+                        <img src="img/Bus.png" class="card-img-top mt-2" alt="..." style="height: 220px; width: 360px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Memorias</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i> La memoria de CPU, comúnmente conocida como memoria RAM (Random Access Memory),
+                            es un tipo de almacenamiento temporal de alta velocidad que el procesador utiliza
+                            para guardar datos e instrucciones de las aplicaciones en ejecución. Es volátil
+                            (pierde datos sin energía) y esencial para la velocidad y la multitarea, con estándares
+                            actuales como DDR4 y DDR5.
+                        </i>
+                        <img src="img/MEMORIA.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 140px; width: 360px;">
+                    </div>
+                    <div class="modal-body">
+                        <b><i>1.3 Memoria Principal</i></b>
+                    </div>
+                    <div class="modal-body">
+                        La memoria RAM funciona como la memoria a corto plazo de tu computadora, almacenando
+                        temporalmente los datos y programas que la CPU necesita usar de forma inmediata para un
+                        acceso rapidísimo, actuando como un búfer ultrarrápido entre el almacenamiento a largo
+                        plazo (disco duro/SSD) y el procesador, lo que permite una multitarea fluida y un rendimiento
+                        general ágil.
+                        <img src="img/MPrincipal.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 150px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Memoria Cache</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i> La memoria caché es un tipo de almacenamiento temporal de alta velocidad,
+                            situado entre la CPU y la RAM, que guarda los datos e instrucciones utilizados
+                            con más frecuencia para acelerar el rendimiento del sistema. Actúa como intermediario,
+                            permitiendo al procesador acceder rápidamente a información sin tener que buscarla
+                            constantemente en la RAM, muchomás lenta.
+                        </i>
+                        <img src="img/CACHE.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 140px; width: 360px;">
+                        <img src="img/MCAche.jpg " class="card-img-top mt-2" alt="..."
+                            style="height: 180px; width: 360px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>1.4 Modulos Entrada-Salida E/S</i></b>
+                    </div>
+                    <div class="modal-body">
+                        Los módulos de E/S son la interfaz entre la CPU y los periféricos. Su función es
+                        gestionar las diferencias de velocidad, formatos de datos y voltajes entre el
+                        procesador y el hardware externo.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>E/S Programadas</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i> La entrada/salida (E/S) programada es un método de comunicación entre la CPU y
+                            los periféricos donde el procesador controla directamente toda la operación.
+                            La CPU solicita la transferencia y, mediante sondeo (polling), verifica continuamente
+                            si el dispositivo está listo, ocupando recursos del sistema hasta completar la acción.
+                        </i>
+                        <img src="img/Programada.jpeg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 260px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>E/S Interrupciones</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i> La Entrada/Salida (E/S) mediante interrupciones es un método eficiente donde el
+                            periférico avisa a la CPU que está listo para transferir datos, permitiendo al
+                            procesador ejecutar otras tareas mientras espera. Cuando el dispositivo (teclado,
+                            disco, red) tiene datos, envía una señal (IRQ) que suspende temporalmente el programa
+                            actual para atender la operación.
+                        </i>
+                        <img src="img/Interrupcion.jpeg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 260px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>1.5 Acceso directo a memoria</i></b>
+                    </div>
+                    <div class="modal-body">
+                        El módulo DMA controla el intercambio de datos entre la memoria principal y el dispositivo de
+                        E/S.
+                        Gracias a DMA, el dispositivo puede transferir datos directamente hacia y desde la memoria, en
+                        lugar
+                        de utilizar la CPU como intermediario, y así puede aliviar la congestión en el bus. La CPU solo
+                        está
+                        involucrada al principio y al final de la transferencia y se interrumpe solo después de que se
+                        haya
+                        transferido todo el bloque.
+                        <img src="img/DMA.jpg" class="card-img-top mt-2" alt="..." style="height: 250px; width: 430px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>1.6 Buses</i></b>
+                    </div>
+                    <div class="modal-body">
+                        Un bus, en informática y tecnología digital, es una vía electrónica por la que se transfieren
+                        datos.
+                        Es esencial para la comunicación entre componentes dentro de una computadora o red. Estos
+                        canales
+                        transmiten señales a diferentes velocidades, permitiendo que los datos fluyan sin
+                        interrupciones.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Tipos de Buses</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i> -Buses de sistema: Conectan la CPU con la memoria principal y otros componentes críticos,
+                            como tarjetas gráficas o de sonido.
+                    </div>
+                    <div class="modal-body">
+                        -Bus de datos: Un bus de datos o bus bidireccional es un tipo de bus de comunicación en el que
+                        se transmiten los datos entre
+                        los diferentes componentes de una computadora o sistema. La información puede fluir en ambas
+                        direcciones, ya sea desde el
+                        ordenador hacia otros dispositivos, o desde los propios dispositivos hacia el ordenador.</div>
+
+                    <div class="modal-body"> -Bus de direcciones: El bus de dirección es un componente separado del bus
+                        de datos en un sistema cuya función principal
+                        es transmitir la dirección de memoria de la información que se desea acceder o transmitir.</div>
+
+                    <div class="modal-body"> -Bus de control: El bus de control es un componente esencial en un sistema
+                        de computadora que se encarga de controlar el
+                        acceso y el uso de las líneas de dirección y datos. Estas líneas son suministradas por
+                        dispositivos específicos que tienen el
+                        control sobre su uso.</div>
+
+                    <div class="modal-body"> -Buses locales: Permiten que dispositivos internos, como discos duros y
+                        unidades de almacenamiento, se conecten a la placa madre.</div>
+
+                    <div class="modal-body"> -Buses periféricos: Hacen posible la conexión de dispositivos externos como
+                        teclados, mouse y monitores.
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Estructura</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i>
+                            La estructura de los buses en arquitectura de computadoras es el sistema de interconexión
+                            física
+                            (cables, pistas en la placa base) que permite la transferencia de datos entre la CPU, la
+                            memoria
+                            y los periféricos. Se organizan en líneas de datos, direcciones y control, clasificándose
+                            funcionalmente
+                            en buses de sistema (rápidos) y buses de expansión (lentos) para optimizar el rendimiento.
+                        </i>
+                        <img src="img/Estructura.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 260px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Jerarquía</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i>
+                            La jerarquía de buses en la arquitectura de computadoras organiza las vías de comunicación
+                            por velocidad
+                            y función, conectando el procesador con componentes más lentos mediante niveles.
+                            Generalmente se estructura
+                            en: Bus Local/Procesador (el más rápido), Bus de Sistema/Caché (RAM), y Buses de
+                            Expansión/E/S (periféricos
+                            como SATA, USB).
+                        </i>
+                        <img src="img/Jerarquía.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 460px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>1.7 Interrupciones</i></b>
+                    </div>
+                    <div class="modal-body">
+                        Una interrupción consiste en un mecanismo que provoca la alteración del orden lógico de
+                        ejecución de instrucciones como respuesta a un evento externo, generado por el hardware
+                        de entrada/salida en forma asincrónica al programa que está siendo ejecutado y fuera de
+                        su control.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Sincronización con la E/S</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i>
+                            La sincronización de Entrada/Salida (E/S) por interrupciones permite a la CPU
+                            realizar otras tareas mientras un periférico procesa datos, mejorando drásticamente el
+                            rendimiento al eliminar la espera activa. Cuando el dispositivo de E/S termina, envía
+                            una señal (IRQ) a la CPU, provocando una rutina de servicio de interrupción (ISR) que
+                            gestiona la transferencia de datos
+                        </i>
+                        <img src="img/Sincronizacion.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 460px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Técnica de Poleo</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i>
+                            La técnica de poleo (del inglés polling, que significa sondeo o encuesta) en las
+                            interrupciones de computadora es un método de gestión de entrada/salida (E/S) donde la
+                            unidad central de procesamiento (CPU) verifica repetidamente y de forma activa el
+                            estado de un dispositivo periférico para determinar si necesita atención.
+                        </i>
+                        <img src="img/Poleo.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 460px;">
+                    </div>
+
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-success" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModa2lLabel">Unidad 2</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <b><i>2.1 Organización del Procesador</i></b>
+                    </div>
+
+                    <div class="modal-body"><i>
+                            La organización del procesador (CPU) se refiere a la estructura interna y
+                            componentes interconectados —Unidad de Control, ALU, Registros y Caché—
+                            diseñados para ejecutar instrucciones mediante el ciclo de captación y
+                            ejecución, basado comúnmente en la arquitectura de Von Neumann. Actúa
+                            como el "cerebro" de la computadora, procesando datos y gestionando el
+                            flujo de información.
+                            <img src="img/OrganizacionProcesador.jpg " class="card-img-top mt-2" alt="..."
+                                style="height: 360px; width: 420px;">
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>2.2 Estructura de registros</i></b>
+                    </div>
+
+                    <div class="modal-body"><i>
+                            Los registros son memorias internas de alta velocidad dentro de la CPU
+                            que almacenan datos, instrucciones y direcciones temporales para acelerar
+                            el procesamiento. Se estructuran principalmente en registros visibles al
+                            usuario (datos/uso general) y registros de control/estado (gestionan la
+                            ejecución), con tamaños de 8 a 64 bits.
+                            <img src="img/EstReg.png" class="card-img-top mt-2" alt="..."
+                                style="height: 280px; width: 450px;">
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Registros visibles a Usuario</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i>
+                            Los registros visibles al usuario son ubicaciones de almacenamiento rápido
+                            dentro de la CPU que pueden ser referenciadas, leídas o modificadas mediante
+                            lenguaje máquina o ensamblador. Permiten a los programadores minimizar referencias
+                            a memoria principal, optimizando el rendimiento. Se clasifican principalmente en
+                            registros de uso general, datos, direcciones y códigos de condición.
+                        </i>
+                        <img src="img/RegViAUsuario.jpeg" class="card-img-top mt-2" alt="..."
+                            style="height: 270px; width: 460px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Registros de control y estado</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i>Los registros de control y de estados son memorias ultrarrápidas y de
+                            baja capacidad dentro del procesador (CPU) que gestionan el flujo de
+                            instrucciones y reflejan el estado operativo. Mientras los registros
+                            de control dirigen las operaciones de la CPU, los de estado (flags)
+                            indican los resultados de las operaciones, siendo esenciales para el
+                            sistema operativo.
+                        </i>
+                        <img src="img/Reg_control_estado.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 270px; width: 460px;">
+                    </div>
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Registros de control</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i>
+                            Los registros de control son componentes fundamentales en arquitectura de
+                            computadoras que gestionan el funcionamiento de la CPU y dispositivos digitales,
+                            modificando modos de operación (como paginación, protección y habilitación de
+                            interrupciones). Generalmente no son visibles al usuario y operan en modo
+                            privilegiado para el control de la ejecución.Son utilizados por la unidad de
+                            control para dirigir la operación del procesador y, a menudo, solo son visibles
+                            en modo kernel.
+                        </i>
+
+                        <div class="modal-body">
+                            <p class="text-decoration-underline"><i>Registros de estado</i></p>
+                        </div>
+                        <div class="modal-body">
+                            <i>
+                                Los registros de estado (o status registers) en arquitectura de computadoras
+                                son pequeñas memorias de alta velocidad dentro de la CPU que almacenan indicadores
+                                (flags) sobre el resultado de operaciones aritméticas y lógicas. Funcionan como
+                                memoria temporal para gestionar el flujo de ejecución, indicando condiciones como
+                                si un resultado fue cero, negativo o hubo un desbordamiento.También llamados palabras
+                                de estado del programa (PSW), reflejan las condiciones del procesador después de una
+                                operación aritmética o lógica.
+                            </i>
+
+                            <div class="modal-body">
+                                <b> • Registro de direcciones de memoria (MAR)</b>, el cual contiene la dirección en
+                                donde
+                                se efectuará la próxima lectura o escritura de datos. El numero de direcciones depende
+                                del tamaño de la MAR.
+                            </div>
+                            <div class="modal-body">
+                                <b>• Registro de datos de memoria (MBR)</b>, contiene los datos que van a ser escritos
+                                en la
+                                memoria o los que fueron leídos en ella.
+                            </div>
+
+                            <div class="modal-body">
+                                <b> • Registro de direcciones de entrada y salida (I/O AR)</b>, especifica al
+                                dispositivo ya sea de entrada o salida</i>
+                            </div>
+
+                            <div class="modal-body">
+                                <b>• Registro de datos de entrada y salida (I/O BR)</b>, es una área temporal en donde
+                                se
+                                lleva a cabo el intercambio de datos entre el procesador y el dispositivo de entrada
+                                y salida que esta especificado en IOAR.</i>
+                            </div>
+
+                            <div class="modal-body">
+                                <b>• Registro de instrucciones (IR)</b>, contiene la dirección de la siguiente
+                                instrucción
+                                que se va a ejecutar. </i>
+                            </div>
+
+                            <div class="modal-body">
+                                <b>• Palabras de estado del programa (PSW)</b>, contiene códigos de condición junto con
+                                otras informaciones de estado como el signo, acarro, desbordamiento, entre otras. </i>
+                            </div>
+
+                            <img src="img/Regiarq.jpg" class="card-img-top mt-2" alt="..."
+                                style="height: 270px; width: 460px;">
+                        </div>
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>2.3 Ciclo de la instrucción</i></b>
+                    </div>
+
+                    <div class="modal-body"><i>
+                            El ciclo de instrucción (o ciclo fetch-decode-execute) es el proceso continuo mediante el
+                            cual la CPU de una computadora busca, interpreta y ejecuta cada instrucción de un programa
+                            máquina. Consta de fases fundamentales: búsqueda (fetch), decodificación, ejecución y
+                            almacenamiento, repitiéndose millones de veces por segundo.
+                            <img src="img/Ciclo_instrucción.jpg" class="card-img-top mt-2" alt="..."
+                                style="height: 280px; width: 450px;">
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    2.3.1 Ciclo Fetch-Decode</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        El ciclo Fetch-Decode-Execute (Búsqueda-Decodificación-Ejecución) es el proceso fundamental
+                        que realiza la CPU para procesar instrucciones, repitiéndose continuamente desde el arranque
+                        hasta el apagado. Consta de tres fases clave: buscar la instrucción en la memoria (Fetch),
+                        interpretarla (Decode) y realizar la acción (Execute).El ciclo Fetch-Decode
+                        (Búsqueda-Decodificación)
+                        es la primera parte del ciclo de instrucción del procesador (o CPU), responsable de captar una
+                        instrucción
+                        desde la memoria RAM y prepararla para su ejecución. La CPU repite este proceso continuamente
+                        mientras está
+                        encendida para procesar software.
+                        <img src="img/Fetch.png" class="card-img-top mt-2" alt="..."
+                            style="height: 160px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    2.3.2 Segmentación-Execute</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        La segmentación de instrucciones (pipelining) es una técnica de arquitectura de computadoras
+                        que mejora el rendimiento al ejecutar varias instrucciones en paralelo, dividiéndolas en etapas
+                        secuenciales (fetch, decode, execute, etc.).
+                        <img src="img/SegInsPipelining.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 200px; width: 450px;">
+
+                    </div>
+
+                    <div class="modal-body">
+                        <b> • Ciclo Fetch-Decode-Execute: </b>La base del procesamiento donde una instrucción se busca,
+                        decodifica y ejecuta. La segmentación permite que, mientras una instrucción se ejecuta, otra se
+                        decodifique y una tercera se busque, optimizando el tiempo.
+                    </div>
+                    <div class="modal-body">
+                        <b>• Paralelismo de Instrucciones: </b>La segmentación busca mantener ocupada cada parte del
+                        procesador, procesando diferentes partes de las instrucciones simultáneamente.
+                    </div>
+
+                    <div class="modal-body">
+                        <b> • Etapas de Segmentación:</b>Un procesador segmentado divide el proceso en etapas
+                        (por ejemplo, 5 etapas típicas: IF, ID, EX, MEM, WB).</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <b>• Riesgos (Hazards): </b>Situaciones que impiden que la siguiente instrucción se
+                        ejecute en el siguiente ciclo.</i>
+                    </div>
+
+                    <img src="img/SegExe.jpg " class="card-img-top mt-2" alt="..." style="height: 290px; width: 480px;">
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    2.3.3 Conjunto de Instrucciones</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        La Arquitectura de Conjunto de Instrucciones (ISA, por sus siglas en inglés) es la interfaz
+                        fundamental entre el software y el hardware de una computadora, definiendo el conjunto completo
+                        de comandos binarios que un procesador puede entender y ejecutar. Incluye operaciones
+                        aritméticas,
+                        lógicas, manipulación de datos y control de flujo.
+                        <img src="img/ISA.jpg" class="card-img-top mt-2" alt="..." style="height: 200px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>2.4 Modos de direccionamiento</i></b>
+                    </div>
+
+                    <div class="modal-body"><i>
+                            Los modos de direccionamiento son los mecanismos que utiliza el procesador para localizar
+                            datos u operandos
+                            durante la ejecución de una instrucción. Definen cómo calcular la dirección de memoria
+                            efectiva o dónde se
+                            encuentra el operando (registros, memoria o dentro de la instrucción), facilitando el manejo
+                            de datos, la
+                            reubicación de código y optimizando el espacio.
+                            <img src="img/Modos de Direccionamiento.png" class="card-img-top mt-2" alt="..."
+                                style="height: 280px; width: 450px;">
+                        </i>
+                    </div>
+
+
+                    <div class="modal-body">
+                        <i><b> • Direccionamiento Inmediato: </b>El operando está incluido explícitamente en
+                            la propia instrucción. Ejemplo: MOV AX, 5 (cargar 5 en AX).</i>
+                        <img src="img/Inmediato.png" class="card-img-top mt-2" alt="..."
+                            style="height: 150px; width: 430px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>• Direccionamiento de Registro: </b>El operando se encuentra en un registro de la
+                            CPU, lo que lo hace muy rápido. Ejemplo: ADD AX, BX.</i>
+                        <img src="img/DireRegistro.png" class="card-img-top mt-2" alt="..."
+                            style="height: 290px; width: 460px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Direccionamiento Directo (o Absoluto):</b>La instrucción contiene la dirección
+                            de memoria exacta del operando. Ejemplo: MOV AX, [1000h].</i>
+                        <img src="img/DIREdirecto.png" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 420px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>• Direccionamiento Indirecto (por Registro o Memoria):</b>La instrucción proporciona
+                            la dirección donde se encuentra el puntero al dato, no el dato en sí. Ejemplo: MOV AX,
+                            [BX].</i>
+                        <img src="img/DIREindirecto.png" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 280px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>• Direccionamiento por Desplazamiento/Indexado:</b>Combina una dirección base
+                            (en un registro) con un valor constante (desplazamiento) para calcular la dirección
+                            final. Muy usado para arreglos.</i>
+                        <img src="img/Desplazamiento.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 230px; width: 410px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>• Direccionamiento Implícito/Implícito: </b>La instrucción no necesita especificar
+                            operandos porque estos están predefinidos, como el acumulador.</i>
+                        <img src="img/DireImplicito.png" class="card-img-top mt-2" alt="..."
+                            style="height: 210px; width: 350px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>• Direccionamiento de Pila:</b> El operando se encuentra en la cima de la pila
+                            (stack).</i>
+                        <img src="img/pila.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 190px; width: 350px;">
+                    </div>
+
+
+                    <div class="modal-body">
+                        <b><i>2.5 Casos de estudio</i></b>
+                    </div>
+
+                    <div class="modal-body"><i>
+                            El estudio de la estructura y funcionamiento del procesador (CPU) se centra en cómo se
+                            organizan los componentes
+                            internos (arquitectura) y cómo ejecutan instrucciones (funcionamiento) para procesar datos.
+                            A continuación,
+                            se presentan casos de estudio clave basados en el diseño, arquitectura y funcionamiento real
+                            de los
+                            procesadores modernos.
+                            Los casos de estudio en arquitectura de computadoras abarcan desde el diseño y optimización
+                            de procesadores
+                            (RISC vs. CISC, multicore), la organización de memorias (caché, RAM, física/virtual), hasta
+                            la implementación
+                            de algoritmos paralelos y sistemas embebidos. Estos estudios analizan el rendimiento y la
+                            eficiencia de hardware
+                            específico.
+                            <img src="img/CasosEU2.jpg" class="card-img-top mt-2" alt="..."
+                                style="height: 280px; width: 450px;">
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>1. Caso de Estudio: Arquitectura ARM vs. x86 (CISC vs. RISC)</b>
+                            Los procesadores ARM (utilizados en móviles, Apple Silicon M1/M2/M3) usan un conjunto
+                            de instrucciones reducido (RISC), mientras que Intel/AMD utilizan un conjunto complejo
+                            (CISC).
+                            ARM busca eficiencia con instrucciones simples y pipelines (tuberías) profundos. X86 traduce
+                            instrucciones complejas en microinstrucciones RISC internas, ofreciendo gran potencia pero
+                            mayor consumo.
+                            ARM busca eficiencia con instrucciones simples y pipelines (tuberías) profundos. X86 traduce
+                            instrucciones
+                            complejas en microinstrucciones RISC internas, ofreciendo gran potencia pero mayor consumo.
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>2. Caso de Estudio: Evolución de los procesadores Intel Core (i5 vs. i7)</b>
+                            Estructura: Uso de caché L3 compartida, controladora de memoria integrada y núcleos de CPU
+                            que comparten recursos.
+                            Funcionamiento: Tecnologías como Turbo Boost aumentan la frecuencia según la carga de
+                            trabajo,
+                            mientras que el Hyperthreading (en i7) permite duplicar núcleos virtuales para mayor
+                            paralelismo.
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>3. Caso de Estudio: El Cuello de Botella de Von Neumann</b>
+                            Problema: La arquitectura de Von Neumann utiliza una única memoria para datos e
+                            instrucciones,
+                            lo que limita la velocidad de procesamiento cuando la CPU es mucho más rápida que el bus de
+                            memoria.
+                            Solución: Los procesadores modernos mitigan esto con memorias caché jerárquicas (L1, L2, L3)
+                            y estructuras
+                            tipo SoC (System on a Chip), integrando funciones en un solo circuito para reducir la
+                            dependencia de la
+                            memoria RAM.
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>4. Caso de Estudio: Diseño de un Procesador en FPGA (Soft-core)</b>
+                            Estructura: Implementación de un procesador de código abierto como RISC-V en
+                            un FPGA (Field Programmable Gate Array).Funcionamiento: Los estudiantes diseñan
+                            y verifican el ciclo de "búsqueda-decodificación-ejecución" (fetch-decode-execute),
+                            comparando diseños de 3 etapas de pipeline frente a un diseño no segmentado.
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>5. Caso de Estudio: Procesamiento Heterogéneo (GPU + CPU)</b>
+                            Estructura: Integración de la unidad de procesamiento gráfico (GPU) directamente en la
+                            placa del procesador (CPU).Funcionamiento: La CPU gestiona tareas secuenciales y del
+                            sistema operativo, mientras que la GPU maneja el paralelismo masivo (renderizado de
+                            gráficos,
+                            cálculos científicos, IA).
+                        </i>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-success" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModal3Label">Unidad 3</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <b><i>3.1 Chip Set</b> </i>
+                    </div>
+
+                    <div class="modal-body"><i>
+                            El chipset es un conjunto de circuitos electrónicos integrados en la placa
+                            base (motherboard) cuya función principal es coordinar ycontrolar la comunicación
+                            entre todos los componentes del sistema. Actúa como un centro de control, permitiendo
+                            que el procesador(CPU), la memoria RAM, los dispositivos de almacenamiento y los
+                            periféricos intercambien información de manera eficiente. Sin el chipset, los componentes
+                            no podrían trabajar de forma organizada ni sincronizada.
+                            <img src="img/ChipSet.png" class="card-img-top mt-2" alt="..."
+                                style="height: 280px; width: 450px;">
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Gestión de comunicación: </b>Controla el flujo de datos entre CPU,
+                            RAM, GPU y dispositivos de entrada/salida.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>• Control de buses: </b>Administra los diferentes canales de comunicación
+                            (buses) del sistema, determinando la velocidad y prioridad de transmisión.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Compatibilidad de hardware:</b>Define qué tipos de procesadores, memorias y
+                            dispositivos pueden ser utilizados en la placa base.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>• Gestión de periféricos:</b>Controla dispositivos como: o USB o Discos duros
+                            (HDD/SSD) o Tarjetas de red oAudio</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>• Optimización del rendimiento:</b>Regula la velocidad de transferencia de datos
+                            y evita conflictos entre dispositivos.</i>
+                    </div>
+                    <img src="img/FuncionChipSet.jpg" class="card-img-top mt-2" alt="..."
+                        style="height: 290px; width: 410px;">
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Estructura del Chipset (Arquitectura Clásica)</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>Northbridge (Puente Norte): </b></i>
+                    </div>
+                    <div class="modal-body">
+                        <i>Se encargaba de la comunicación de alta velocidad. Funciones: </i>
+                    </div>
+
+                    <div class="modal-body"> <i>• Conectar directamente con la CPU</i></div>
+                    <div class="modal-body"> <i>• Gestionar la memoria RAM</i></div>
+                    <div class="modal-body"> <i>• Controlar la tarjeta gráfica (AGP o PCI Express)</i></div>
+
+                    <div class="modal-body">
+                        <i><b>Southbridge (Puente Sur): </b></i>
+                    </div>
+                    <div class="modal-body">
+                        <i>Se encargaba de la comunicación de baja velocidad. Funciones: </i>
+                    </div>
+
+                    <div class="modal-body"> <i>• Controlar puertos USB</i></div>
+                    <div class="modal-body"> <i>• Manejar discos duros (SATA)</i></div>
+                    <div class="modal-body"> <i>• Administrar audio y red</i></div>
+                    <div class="modal-body"> <i>• Controlar BIOS y periféricos</i></div>
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.1.1 Unidad Central de Procesamiento (CPU)</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        La Unidad Central de Procesamiento (CPU) es el componente principal de la computadora
+                        encargado de interpretar y ejecutar instrucciones provenientes de los programas. Se le
+                        conoce como el “cerebro del computador”, ya que controla todas las operaciones del sistema
+                        y coordina el funcionamiento de los demás componentes.
+                        <img src="img/CPU.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Ciclo de Instrucción</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i>Ciclo Fetch - Decode - Execute </i>
+                    </div>
+
+                    <div class="modal-body"> <i>1. Fetch (Buscar): Obtiene la instrucción desde la memoria RAM</i></div>
+                    <div class="modal-body"> <i>2. Decode (Decodificar): Interpreta la instrucción</i></div>
+                    <div class="modal-body"> <i>3. Execute (Ejecutar): Realiza la operación correspondiente.
+                            Este ciclo se repite millones de veces por segundo.</i></div>
+                    <img src="img/F-D-E.png" class="card-img-top mt-2" alt="..." style="height: 250px; width: 450px;">
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.1.2 Controlador del Bus</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        El controlador de bus (bus de control) en arquitectura de computadoras es un componente esencial
+                        que gestiona y coordina las señales de temporización, lectura/escritura y control entre la CPU,
+                        la memoria y los dispositivos de entrada/salida (E/S). Este bus asegura la comunicación
+                        sincronizada
+                        y organizada entre los distintos módulos del hardware.
+                        <img src="img/ContBus.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 450px;">
+                    </div>
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Tipos de buses</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b>Bus de datos: </b></i>
+                    </div>
+                    <div class="modal-body"> <i>• Transporta la información (datos)</i></div>
+                    <div class="modal-body"> <i>• Es bidireccional (va y viene) Bus de direcciones</i></div>
+                    <div class="modal-body"> <i>• Indica la ubicación de memoria a la que se quiere acceder</i></div>
+                    <div class="modal-body"> <i>• Generalmente es unidireccional (desde la CPU)</i></div>
+
+                    <div class="modal-body">
+                        <i><b>Bus de Control: </b></i>
+                    </div>
+                    <div class="modal-body"> <i>• Transporta señales de control</i></div>
+                    <div class="modal-body"> <i>•Coordina las operaciones del sistema</i></div>
+
+                    <div class="modal-body">
+                        <i><b>EJEMPLOS DE SEÑALES: </b></i>
+                    </div>
+                    <div class="modal-body"> <i>• Lectura (Read)</i></div>
+                    <div class="modal-body"> <i>• Escritura (Write)</i></div>
+                    <div class="modal-body"> <i>• Interrupciones</i></div>
+                    <img src="img/TIPOBus.png" class="card-img-top mt-2" alt="..." style="height: 250px; width: 450px;">
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.1.3 Puertas de Entrada y Salida E/S</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        En arquitectura de computadoras, las puertas de entrada y salida (E/S o I/O) son las
+                        interfaces físicas y lógicas que permiten al procesador (CPU) comunicarse con el mundo
+                        exterior. Actúan como puentes de datos entre el sistema y los periféricos (teclado, monitor,
+                        discos o red).
+                        <img src="img/PuertasEyS.png" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.1.4 Controlador de interrupciones</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        Un controlador de interrupciones es un componente de hardware (o módulo en un procesador) que
+                        gestiona
+                        las señales de interrupción. Su función principal es recibir eventos de múltiples fuentes,
+                        priorizarlos
+                        y presentarlos a la CPU de forma ordenada, evitando que el procesador tenga que revisar
+                        constantemente
+                        el estado de cada dispositivo. Recibe avisos (llamados IRQ) de diversos componentes, como
+                        teclados,
+                        discos duros o temporizadores. Determina qué evento es más urgente. Los críticos (como una falla
+                        de energía)
+                        se atienden primero. Envía una señal a la CPU para pausar la tarea actual y atender el evento.
+                        Indica al
+                        procesador qué rutina o código específico debe ejecutar para solucionar esa interrupción en
+                        particular.
+                        <img src="img/ConInt.png" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Tipos </i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • PIC (Controlador Programable de Interrupciones):</b>Maneja múltiples líneas de
+                            interrupción
+                            de hardware y las combina en una o varias hacia la CPU. Un ejemplo clásico en la
+                            arquitectura x86 es
+                            el chip 8259A.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • APIC (Controlador Avanzado):</b>Es la evolución moderna del PIC. Se utiliza en sistemas
+                            multiprocesador y permite enrutar interrupciones entre diferentes núcleos de la CPU de forma
+                            dinámica.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • NVIC (Controlador Vectorizado e Anidado):</b> Muy común en microcontroladores modernos
+                            (como la arquitectura ARM Cortex-M), permite manejar interrupciones anidadas (una
+                            interrupción
+                            interrumpe a otra menos importante) de forma rápida y eficiente.</i>
+                    </div>
+                    <img src="img/INTER.png" class="card-img-top mt-2" alt="..." style="height: 250px; width: 250px;">
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.1.5 Controlador de Acceso Directo a Memoria</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        Un Controlador de Acceso Directo a Memoria (DMA, por sus siglas en inglés) es un circuito de
+                        hardware
+                        especializado que permite la transferencia de datos entre periféricos y la memoria RAM, o entre
+                        bloques
+                        de memoria, sin que intervenga la CPU. Esto libera al procesador de la carga de gestionar copias
+                        de archivos
+                        o flujos de información, permitiéndole ejecutar otros procesos de forma simultánea. El
+                        procesador programa el
+                        controlador DMA indicándole la dirección de origen, la dirección de destino y la cantidad de
+                        bytes a transferir.
+                        La CPU cede el control de los buses y el controlador DMA asume el mando, moviendo los datos
+                        directamente desde el
+                        dispositivo (como un disco duro o tarjeta de red) a la memoria principal, o viceversa. Una vez
+                        completada la
+                        transferencia, el controlador envía una señal de interrupción a la CPU para avisarle que los
+                        datos ya están listos
+                        para su uso.
+                        <img src="img/AccessMemory.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        Las transferencias se realizan a la máxima velocidad que permita el hardware. El procesador no
+                        pierde ciclos de
+                        reloj copiando datos byte por byte, aumentando drásticamente el rendimiento general del sistema.
+                        Es fundamental
+                        para operaciones de alta tasa de transferencia (como audio, video y redes) donde interrumpir
+                        constantemente al
+                        procesador sería ineficiente.
+                        <img src="img/EAM.png" class="card-img-top mt-2" alt="..." style="height: 250px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.1.6 Circuitos de temporización</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        Los circuitos de temporización (o timers) son componentes electrónicos fundamentales que
+                        controlan y sincronizan
+                        las operaciones de hardware mediante pulsos eléctricos. En la arquitectura de computadoras,
+                        garantizan que los
+                        componentes funcionen de manera coordinada, desde la ejecución de instrucciones del procesador
+                        hasta la medición
+                        de intervalos de tiempo precisos.
+                        <img src="img/tempoRIZADOR(1).jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>1. El Reloj del Sistema (Clocking)</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i>Es la señal de temporización principal. Actúa como el metrónomo de la computadora,
+                            marcando el ritmo al que la CPU y otros componentes ejecutan cada operación.
+                            <b> Sincronización:</b> Asegura que los datos se transfieran y procesen ordenadamente.
+                            <b>Ciclos de Reloj:</b> Cada ciclo es un pulso eléctrico.
+                            La velocidad de la CPU (medida en GHz) define cuántos ciclos realiza por segundo.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>2. Temporizadores de Hardware (Hardware Timers)</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i>Son contadores físicos integrados en el procesador o en el chipset de la placa base,
+                            encargados de medir el tiempo transcurrido o contar eventos.
+                            <b>Contadores de intervalos:</b> Miden el tiempo contando los pulsos del reloj del sistema.
+                            Cuando llegan a un valor específico, generan una interrupción para que la CPU ejecute una
+                            tarea.
+                            <b>Generación de señales:</b> Ayudan a producir frecuencias específicas,
+                            como las utilizadas en la Modulación por Ancho de Pulso (PWM) para control de ventiladores
+                            o pantallas.
+                            <b> Watchdog Timers (Perros guardianes):</b> Son circuitos especializados que monitorean el
+                            sistema.
+                            Si la computadora se congela y no logra reiniciar el temporizador periódicamente, el
+                            watchdog asume el
+                            control y reinicia el sistema para evitar fallas críticas. </i>
+                    </div>
+
+                    <img src="img/TEMPRI4.jpg" class="card-img-top mt-2" alt="..." style="height: 250px; width: 450px;">
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.1.7 Circuitos de control</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        Los circuitos de control son componentes electrónicos encargados de coordinar, dirigir y
+                        supervisar el
+                        funcionamiento de todos los dispositivos dentro de una computadora. Controla el flujo de datos,
+                        decide
+                        cuándo los datos entran o salen del CPU y coordina memoria, disco y periféricos. Genera señales
+                        de control y
+                        Activa o desactiva componentes. Se asegura de que todo funcione en orden y trabaja junto con el
+                        reloj del sistema.
+                        Detecta eventos externos (teclado, mouse) y le dice al CPU que atienda esos eventos.
+                        <img src="img/CIRControl.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.1.8 Controladores de video</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        En arquitectura de computadoras, un controlador de video (o GPU) es un procesador dedicado
+                        encargado de
+                        renderizar y generar imágenes para visualizarlas en un monitor. Actúa como el puente crítico
+                        entre el
+                        sistema operativo y la pantalla, traduciendo instrucciones del software en señales eléctricas
+                        para los
+                        píxeles.
+                        <img src="img/conv.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 350px; width: 450px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Tipos </i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • GPU (Unidad de Procesamiento Gráfico): </b>El cerebro encargado de los cálculos
+                            matemáticos masivos en paralelo.
+                            Se organiza en arquitecturas específicas (como Ada Lovelace de NVIDIA o RDNA de AMD).</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • VRAM (Memoria de Video): </b>Memoria de alta velocidad dedicada exclusivamente a
+                            almacenar texturas, búferes de
+                            fotogramas y geometrías.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Drivers (Controladores de Software):</b> El programa intermedio que permite que el
+                            sistema operativo y las aplicaciones
+                            (como videojuegos o software de diseño) se comuniquen correctamente con el hardware de
+                            video.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • DAC (Convertidor Digital-Analógico):</b> En monitores antiguos, traduce las señales
+                            digitales de la GPU a señales analógicas;
+                            en la actualidad, se maneja principalmente de forma digital.</i>
+                    </div>
+                    <img src="img/TIPCOV.jpg" class="card-img-top mt-2" alt="..." style="height: 250px; width: 450px;">
+
+                    <div class="modal-body">
+                        <b><i>3.2 Aplicaciones</b> </i>
+                    </div>
+
+                    <div class="modal-body"><i>
+                            La arquitectura de computadoras es la base que conecta el hardware y el software. Sus
+                            aplicaciones prácticas abarcan desde el
+                            diseño de microchips y sistemas embebidos (como el internet de las cosas) hasta la
+                            supercomputación y la optimización de
+                            inteligencia artificial, garantizando un mejor rendimiento y eficiencia energética.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Aplicaciones clave </i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Ofimática: </b> Uso básico (documentos y hojas de cálculo).</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Multimedia:</b>Edición de imagen, audio y video.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Videojuegos:</b> Requieren alto rendimiento gráfico.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Educativas:</b> Aprendizaje y simulaciones.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Empresariales:</b> Control de datos y procesos.</i>
+                    </div>
+
+                    <img src="img/Aplicaciones.png" class="card-img-top mt-2" alt="..."
+                        style="height: 280px; width: 450px;"> </i>
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.2.1 Entrada / Salida</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        Los dispositivos de entrada y salida (E/S o I/O) son componentes periféricos fundamentales
+                        que permiten la interacción entre un sistema informático y el mundo exterior. Los de entrada
+                        introducen datos (teclado, ratón), mientras que los de salida muestran información procesada
+                        (monitor, impresora).
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Entrada (Input): </b> Datos, señales o instrucciones enviados al sistema para su
+                            procesamiento (ej. teclado, micrófono, cámara web).</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Salida (Output):</b>Resultados generados por el sistema tras procesar la información
+                            (ej. monitor, impresoras, altavoces).</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Periféricos Mixtos (E/S):</b> Dispositivos capaces de funcionar en ambas direcciones,
+                            enviando y recibiendo datos (ej. pantallas táctiles, memorias USB, módems).</i>
+                    </div>
+                    <img src="img/EntSal.jpg" class="card-img-top mt-2" alt="..." style="height: 350px; width: 450px;">
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.2.2 Almacenamiento</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        El almacenamiento en arquitectura de computadoras organiza de forma jerárquica los dispositivos
+                        para gestionar, retener y recuperar datos e instrucciones. Su objetivo es equilibrar la
+                        velocidad
+                        del procesador (CPU) y la capacidad de los medios físicos para lograr el máximo rendimiento.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>1. La Jerarquía de Memoria </i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i>Para evitar que el procesador espere por los datos, los sistemas utilizan una estructura
+                            piramidal que va de menor capacidad y mayor velocidad a mayor capacidad y menor
+                            velocidad.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Registros del CPU:</b>Memoria interna del procesador. Es la más rápida (acceso en 1
+                            ciclo de reloj) pero de capacidad mínima.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Memoria Caché (L1, L2, L3): </b>Memoria ultrarrápida ubicada cerca o dentro del CPU.
+                            Almacena datos e instrucciones de uso frecuente para acelerar el procesamiento.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Memoria Principal (RAM): </b> Memoria volátil de acceso aleatorio. Mantiene
+                            temporalmente
+                            los programas y datos que el CPU está utilizando activamente en tiempo real.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Memoria Secundaria / Almacenamiento Masivo:</b> Dispositivos no volátiles que guardan
+                            datos
+                            permanentemente (apagarse no borra la información). Ejemplos clave son los SSDs (Unidades de
+                            Estado Sólido)
+                            y los HDDs (Discos duros mecánicos).</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>2. Formas de Conexión en la Arquitectura</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Almacenamiento Local (DAS):</b> Conectado directo al equipo (por ejemplo,
+                            unidades internas o discos externos vía USB / SATA).</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Almacenamiento en Red (NAS / SAN):</b> Discos centralizados y accesibles a
+                            través de redes de área local para compartir archivos entre múltiples sistemas.</i>
+                    </div>
+
+                    <img src="img/Almacenamiento.JPG" class="card-img-top mt-2" alt="..."
+                        style="height: 280px; width: 450px;"> </i>
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.2.3 Fuentes de Alimentación</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        Una fuente de alimentación es el dispositivo que transforma la corriente alterna (CA) de la
+                        red eléctrica comercial en una o varias corrientes continuas (CC) estables. Su función principal
+                        es suministrar la energía eléctrica con el voltaje y la corriente específicos que requiere un
+                        equipo
+                        para funcionar de manera segura. Recibe la energía del enchufe (por lo general entre 110V y 240V
+                        CA)
+                        y la reduce y convierte en voltajes seguros y útiles (como 12V, 5V o 3.3V CC).
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Tipos</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Lineales: </b> Son más pesadas, voluminosas y sencillas, pero generan menos ruido
+                            eléctrico.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Conmutadas (SMPS): </b> Son más pequeñas, ligeras, eficientes y comunes en la
+                            actualidad para
+                            aparatos como computadoras, cargadores y televisores.</i>
+                    </div>
+
+                    <img src="img/FuentesAlimentación.jpg" class="card-img-top mt-2" alt="..."
+                        style="height: 280px; width: 450px;"> </i>
+
+
+                    <div class="modal-body">
+                        <b><i>3.3 Ambientes de servicio</b> </i>
+                    </div>
+
+                    <div class="modal-body"><i>
+                            En arquitectura de computadoras, los ambientes de servicio se refieren a los entornos de
+                            hardware y
+                            software diseñados para proveer, gestionar y ejecutar recursos computacionales a través de
+                            una red
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>1. Arquitectura Cliente-Servidor</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Funcionamiento:</b> Divide el sistema entre clientes (que solicitan recursos) y
+                            servidores
+                            (que procesan peticiones y proveen datos o servicios centralizados).</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>2. Arquitectura Orientada a Servicios (SOA)</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i><b> • Funcionamiento:</b> Estilo de diseño donde las funciones del software se agrupan en
+                            módulos
+                            o "servicios" que se comunican entre sí a través de una red mediante interfaces
+                            estándar.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Ventajas: </b> Alta reutilización de código, independencia de plataformas y
+                            estandarización.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>3. Microservicios y Contenedores</i></p>
+                    </div>
+                    <div class="modal-body">
+                        <i><b> • Funcionamiento:</b>Evolución de SOA donde una aplicación se divide en pequeños
+                            servicios autónomos,
+                            cada uno ejecutándose en su propio entorno aislado.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Tecnologías clave:</b> Facilita el uso de plataformas de virtualización ligera y
+                            orquestación
+                            para garantizar la disponibilidad.</i>
+                    </div>
+                    <img src="img/AMBSERV.png" class="card-img-top mt-2" alt="..." style="height: 280px; width: 450px;">
+                    </i>
+
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.3.1 Negocios</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        Los negocios en arquitectura de computadoras abarcan desde la creación de hardware especializado
+                        e
+                        inteligencia artificial hasta la consultoría de infraestructura.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Importancia</i></p>
+                    </div>
+                    <div class="modal-body"><i> • Automatizan tareas</i></div>
+                    <div class="modal-body"><i> • Gestionan datos</i></div>
+                    <div class="modal-body"><i> • Mejoran la comunicación</i></div>
+                    <div class="modal-body"><i> • Facilitan la toma de decisiones</i></div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Áreas de Uso</i></p>
+                    </div>
+                    <div class="modal-body"><i> • Administración</i></div>
+                    <div class="modal-body"><i> • Contabilidad</i></div>
+                    <div class="modal-body"><i> • Ventas</i></div>
+                    <div class="modal-body"><i> • Recursos humanos</i></div>
+                    <div class="modal-body"><i> • Comunicación</i></div>
+                    <div class="modal-body"><i> • Marketing</i></div>
+
+                    <img src="img/Negocios.jpg" class="card-img-top mt-2" alt="..."
+                        style="height: 280px; width: 450px;"> </i>
+
+
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.3.2 Industria</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        La arquitectura de computadoras impulsa el desarrollo de hardware y sistemas embebidos.
+                        Sus principales industrias incluyen semiconductores (fabricación de microprocesadores),
+                        centros de datos y nube, automotriz (vehículos autónomos) y electrónica de consumo, todas
+                        ellas marcadas por la innovación continua.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>1. Semiconductores y Diseño de Chips</i></p>
+                    </div>
+                    <div class="modal-body"><i> 2. Centros de Datos y Cloud Computing</i></div>
+                    <div class="modal-body"><i> 3. Industria Automotriz y Movilidad Autónomad</i></div>
+                    <div class="modal-body"><i> 4. Electrónica de Consumo y Edge Computing</i></div>
+                    <div class="modal-body"><i> 5. Computación Industrial y Sistemas Embebidos</i></div>
+                    <img src="img/Industria.png" class="card-img-top mt-2" alt="..."
+                        style="height: 280px; width: 450px;"> </i>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>
+                                    3.3.3 Comercio Electrónico</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        La arquitectura de computadoras en el comercio electrónico se refiere a la
+                        infraestructura de hardware y software que soporta las ventas digitales.
+                        Acelera las transacciones en tiempo real al optimizar servidores, bases de
+                        datos y APIs. Esto permite procesar pagos y gestionar inventarios de manera
+                        simultánea sin interrupciones.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Niveles principales de la infraestructura</i></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i><b> • Nivel de Usuario (Frontend): </b> Las interfaces y aplicaciones web con las que
+                            interactúa el cliente (catálogos, carritos).</i>
+                    </div>
+                    <div class="modal-body">
+                        <i><b> • Nivel de Funcionalidad Técnica (Backend):</b> La lógica de negocios que procesa
+                            los pedidos, gestiona el inventario y aplica filtros de seguridad.</i>
+                    </div>
+                    <div class="modal-body">
+                        <i><b> • Nivel de Infraestructura: </b> Servidores físicos o en la nube, balanceadores de
+                            carga, cortafuegos y bases de datos que soportan el tráfico del sitio.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Importancia</i></p>
+                    </div>
+                    <div class="modal-body"><i> • Permite comprar y vender productos en línea</i></div>
+                    <div class="modal-body"><i> • Facilita pagos digitales</i></div>
+                    <div class="modal-body"><i> • Ahorra tiempo</i></div>
+                    <div class="modal-body"><i> • Permite acceder desde cualquier lugar</i></div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Áreas de Uso</i></p>
+                    </div>
+                    <div class="modal-body"><i> • Tiendas en línea</i></div>
+                    <div class="modal-body"><i> • Pagos electrónicos</i></div>
+                    <div class="modal-body"><i> • Ventas</i></div>
+                    <div class="modal-body"><i> • Marketing digital</i></div>
+                    <div class="modal-body"><i> • Atención al cliente</i></div>
+                    <div class="modal-body"><i> • Logística</i></div>
+
+                    <img src="img/COMERCIOelectronico.jpg" class="card-img-top mt-2" alt="..."
+                        style="height: 280px; width: 450px;"> </i>
+
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-success" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModal4Label">Unidad 4</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <b><i>4.1 Aspectos Básicos de la computación paralela</i></b>
+                    </div>
+
+                    <div class="modal-body">
+                        <i>
+                            La computación paralela es una técnica que utiliza múltiples procesadores
+                            o núcleos simultáneamente para resolver problemas complejos, dividiendo
+                            grandes tareas en sub-tareas más pequeñas que se ejecutan al mismo tiempo,
+                            aumentando la velocidad y eficiencia. Es fundamental en la computación de
+                            alto rendimiento (HPC) y el análisis de grandes volúmenes de datos.
+                        </i>
+                        <img src="img/ABCompParalela.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 370px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> División de Tareas (Descomposición):</p>
+                        Un problema grande se descompone en partes más pequeñas y
+                        manejables que pueden procesarse simultáneamente.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> Procesamiento Simultáneo:</p>
+                        Los procesadores trabajan al mismo tiempo, lo que reduce
+                        drásticamente el tiempo total de ejecución en comparación
+                        con un solo procesador.
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>4.2 Tipos de la computación paralela</i></b>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> Paralelismo a nivel de bit: </p>
+                        Aumenta el tamaño de la palabra del procesador
+                        (ej. de 32 a 64 bits), permitiendo procesar más
+                        información en una sola instrucción.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> Paralelismo a nivel de instrucción (ILP):</p>
+                        Reordena y ejecuta múltiples instrucciones
+                        simultáneamente mediante "pipelines" o tuberías,
+                        procesando varias etapas de distintas instrucciones
+                        a la vez.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> Paralelismo de datos: </p>
+                        Divide un programa en subtareas independientes que
+                        se ejecutan simultáneamente en diferentes procesadores.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline">Paralelismo de tareas: </p>
+                        Reordena y ejecuta múltiples instrucciones
+                        simultáneamente mediante "pipelines" o tuberías,
+                        procesando varias etapas de distintas instrucciones
+                        a la vez.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>4.2.1 Clasificación</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i>La computación paralela se clasifica principalmente según la Taxonomía de Flynn
+                            (flujos de instrucciones y datos) y el nivel de paralelismo (bits, instrucciones, datos o
+                            tareas).</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> •SISD (Single Instruction, Single Data): </p>
+                        Procesador secuencial clásico, sin paralelismo.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> •SIMD (Single Instruction, Multiple Data): </p>
+                        Una sola instrucción controla múltiples procesadores
+                        que operan sobre diferentes datos simultáneamente
+                        (ej. procesadores vectoriales, GPUs).
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> •MISD (Multiple Instruction, Single Data):</p>
+                        Múltiples instrucciones procesan el mismo dato. Poco común.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline">•MIMD (Multiple Instruction, Multiple Data): </p>
+                        Múltiples procesadores ejecutan diferentes instrucciones
+                        sobre diferentes conjuntos de datos. Es el modelo más
+                        común en supercomputadoras y sistemas multinúcleo modernos.
+                    </div>
+                    <img src="img/TaxFlynn.jpg" class="card-img-top mt-2" alt="..."
+                        style="height: 250px; width: 370px;">
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>4.2.2 Arquitectura de computadoras
+                                    secuenciales</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i>La arquitectura de computadoras secuenciales, basada fundamentalmente en el modelo de Von
+                            Neumann,
+                            ejecuta instrucciones una tras otra en un orden específico, donde cada tarea debe
+                            completarse antes
+                            de iniciar la siguiente. Utiliza una CPU, memoria unificada para datos e instrucciones, y
+                            buses de
+                            comunicación para procesar información de manera ordenada y automática.</i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i>
+                            <p class="text-decoration-underline">Ventajas:</p>Diseño simple y fácil de programar y
+                            base conceptual para arquitecturas modernas.
+                        </i>
+                    </div>
+
+                    <div class="modal-body">
+                        <i>
+                            <p class="text-decoration-underline">Limitaciones:</p>Bajo rendimiento en tareas paralelas,
+                            una instrucción por ciclo de reloj y cuellos de botella en acceso a memoria.
+                        </i>
+                    </div>
+                    <img src="img/ArqCompSec.JPG" class="card-img-top mt-2" alt="..."
+                        style="height: 250px; width: 480px;">
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>4.2.3 Organización de direcciones de memoria</i></b>
+                        </p>
+                    </div>
+                    <div class="modal-body">
+                        <i>La organización de direcciones de memoria utiliza un sistema jerárquico y virtual para
+                            gestionar
+                            datos eficientemente. La CPU trabaja con direcciones lógicas (virtuales), que la Unidad de
+                            Gestión
+                            de Memoria (MMU) traduce a direcciones físicas reales en la RAM, a menudo usando paginación.
+                            La
+                            memoria se organiza en niveles: registros (más rápidos), caché, RAM y disco duro.</i>
+                        <img src="img/DireccionMemoria.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 370px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> • Memoria Líneal: </p>
+                        Los datos se almacenan uno tras otro, en direcciones consecutivas.
+                        Es simple pero no muy eficiente en sistemas grandes.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"> • Memoria segmentada:</p>
+                        La memoria se divide en partes llamadas segmentos, como código,
+                        datos y pila, lo que permite una mejor organización.
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline">• Memoria paginada: </p>
+                        La memoria se divide en bloques del mismo tamaño llamados páginas,
+                        lo que ayuda a evitar desperdicio de espacio y mejora el rendimiento.
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>4.3 Sistemas de memoria (Compartida)</i></b>
+                        <img src="img/MemoMultiprocesadores.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 430px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <i>Los sistemas de memoria compartida son arquitecturas donde múltiples procesadores
+                            o procesos acceden a un conjunto común de memoria, permitiendo una comunicación rápida
+                            y eficiente al leer/escribir en ubicaciones compartidas. Es una técnica clave para el
+                            paralelismo en servidores y sistemas multinúcleo que requiere sincronización (como
+                            semáforos) para evitar inconsistencias de datos.</i>
+                        <img src="img/SisCompartida.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 430px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Medio Compartido</i></p>
+
+                        <div class="modal-body">
+                            <i> Un sistema de memorias medio compartidas (también llamado memoria compartida intermedia)
+                                es un mecanismo de comunicación entre procesos en sistemas operativos y arquitecturas de
+                                cómputo. Se utiliza para que varios procesos puedan acceder a una misma región de
+                                memoria
+                                y así intercambiar información de manera rápida, sin necesidad de pasar por archivos o
+                                mensajes.</i>
+                        </div>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Conmutadas</i></p>
+
+                        <div class="modal-body">
+                            <i> Un sistema de memorias conmutadas (o conmutación de bancos de memoria, bank switching en
+                                inglés)
+                                es una técnica de arquitectura de computadoras utilizada para aumentar la memoria
+                                disponible más
+                                allá de la cantidad máxima que el procesador puede direccionar directamente.</i>
+                        </div>
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>4.4 Sistema de memorias distribuida</i></b>
+                    </div>
+
+                    <div class="modal-body">
+                        <i>Un sistema de memoria distribuida es una arquitectura de computación paralela donde
+                            cada procesador (nodo) tiene su propia memoria local privada, y los datos se intercambian
+                            explícitamente mediante el paso de mensajes a través de una red. A diferencia de la memoria
+                            compartida, no existe un espacio de memoria único y global, lo que permite una mayor
+                            escalabilidad
+                            en sistemas de alto rendimiento (HPC) y clústeres.</i>
+                        <img src="img/MemDistribuidas.png" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 370px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>Multicomputadoras</i></p>
+
+                        <div class="modal-body">
+                            <i>Las multicomputadoras son sistemas de computación paralela donde múltiples computadoras
+                                autónomas (nodos) están interconectadas por una red de alta velocidad. A diferencia de
+                                los multiprocesadores, cada nodo posee su propia memoria local y CPU (memoria
+                                distribuida),
+                                comunicándose mediante el paso explícito de mensajes. Son ideales para procesamiento
+                                paralelo
+                                a gran escala y clústers.</i>
+                            <img src="img/MULTICOMPUTADORAS.png" class="card-img-top mt-2" alt="..."
+                                style="height: 250px; width: 370px;">
+                        </div>
+                    </div>
+
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><b><i>4.4.1 Redes de Interconexión estáticas</i></b></p>
+                    </div>
+
+                    <div class="modal-body">
+                        <i>Las redes de interconexión estáticas son estructuras de comunicación en sistemas
+                            multiprocesador
+                            donde los nodos (procesadores/memoria) están conectados mediante enlaces físicos directos y
+                            permanentes.
+                            Se caracterizan por tener topologías fijas que no cambian durante el funcionamiento, lo que
+                            limita su
+                            escalabilidad pero permite un rendimiento eficiente si el tráfico es predecible.</i>
+                        <img src="img/RedInterconexionES.jpg" class="card-img-top mt-2" alt="..."
+                            style="height: 250px; width: 390px;">
+                    </div>
+
+                    <div class="modal-body">
+                        <b><i>4.5 Casos para estudio</i></b>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>INTEL CORE / XEON (MULTINÚCLEO Y REDES INTERNAS):</i>
+                        </p>
+
+                        <div class="modal-body">
+                            <i> Destaca por cómo conecta sus núcleos internos. Históricamente han usado redes en Anillo
+                                (Ring Bus)
+                                para procesadores de escritorio y redes enMalla (Mesh) para servidores masivos
+                                (Xeon).</i>
+                            <img src="img/IntelXeon.jpg" class="card-img-top mt-2" alt="..."
+                                style="height: 250px; width: 370px;">
+                        </div>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>AMD RYZEN / EPYC (ARQUITECTURA CHIPLET):</i></p>
+
+                        <div class="modal-body">
+                            <i> En lugar de hacer un chip gigante, AMD fabrica "pedacitos" de
+                                procesador llamados chiplets y los conecta usando su propia red
+                                de interconexión ultra rápida llamada Infinity Fabric.</i>
+                            <img src="img/AMDRYzen.jpg" class="card-img-top mt-2" alt="..."
+                                style="height: 250px; width: 370px;">
+                        </div>
+                    </div>
+
+                    <div class="modal-body">
+                        <p class="text-decoration-underline"><i>NVIDIA GPUS (PARALELISMO MASIVO):</i></p>
+
+                        <div class="modal-body">
+                            <i> Mientras un CPU normal tiene 8 o 16 núcleos muy potentes, una tarjeta gráfica
+                                NVIDIA tiene miles de núcleos más pequeños trabajando al mismo tiempo (ideal
+                                para videojuegos o Inteligencia Artificial).</i>
+                            <img src="img/NVDIAGPUS.jpg" class="card-img-top mt-2" alt="..."
+                                style="height: 250px; width: 370px;">
+                        </div>
+                    </div>
+
+
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-success" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <body style="background-image: url('img/fondo2.jpeg');" class="container mt-2">
+            <header>
+                <div class="container">
+                    <div class="row">
+                        <nav class="navbar" style="background-color: #ffffff; width: 1225px;" data-bs-theme="light">
+                            <div class="columna columna-25 columna-mobile-100">
+                                <img src="img/TECNOL.jpg" class="logo-footer">
+                                <br>
+                                <p>
+                                    <b>INSTITUTO TECNOLOGICO DE SALTILLO </b>
+                                </p>
+                            </div>
+
+
+                            <div class="columna columna-25 columna-mobile-100">
+                                <h3>
+                                    Datos de contacto
+                                </h3>
+                                <ul>
+                                    <li>Ximena Guadalupe Núñez De León</li>
+                                    <li>L24050859@saltillo.tecnm.mx </li>
+                                    <li>+52 8443890778</a></li>
+                                    <li>Perif. Luis Echeverría 1250 - Col. Lourdes<br>Saltillo - México</li>
+                                </ul>
+                            </div>
+     
+                            <div class="columna columna-25 columna-mobile-100">
+                                
+                                <h3>
+                                    Bibliografías
+                                </h3>
+
+                                <a href="Bibliografías.pdf" target="_blank">Ver</a>
+
+                            </div>
+                            <br>
+
+                             <div class="columna columna-25 columna-mobile-100">
+                                
+                                <h3>
+                                    Trabajos
+                                </h3>
+                                <ul>
+                                 <a href="doc/Reporte Primera Practica.2- XimeNu.pdf" target="_blank">Práctica 1</a>
+                                 <a href="doc/Reporte Practica 2.pdf" target="_blank">Práctica 2</a>
+                                 <a href="doc/Procesadores.pdf" target="_blank">Procesadores</a>
+                                 <a href="doc/Memorias RAM. Practica 3.pdf" target="_blank">Práctica 3</a>
+                                 <a href="doc/Gamas de equipos de computo.pdf" target="_blank">Gamas de equipos de computo</a>
+                                 <a href="doc/Diseño de computo.pdf" target="_blank">Diseños de computo</a>
+                                 <a href="doc/Cotización.pdf" target="_blank">Cotización</a>
+                                 <a href="doc/Reporte Practica 4-1.pdf" target="_blank">Práctica 4</a>
+                                </ul>
+                            </div>
+                            <br>
+                           
+                                
+
+                    </div>
+                </div>
+                <div class="barra-footer">
+                    &copy; Derechos Reservados - 2026
+                </div>
+        </body>
+        </nav>
+        </header>
+
+
+
+
+
+    </footer>
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
